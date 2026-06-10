@@ -1,0 +1,16 @@
+Statistical significance test for MULTITRIGGER
+P-values (paired t-test):
+              ONION        AC       DBS  ConfGuard
+ONION      1.000000  0.000044  0.116377   0.000001
+AC         0.000044  1.000000  0.362600   0.092564
+DBS        0.116377  0.362600  1.000000   0.168745
+ConfGuard  0.000001  0.092564  0.168745   1.000000
+
+Cohen's d (effect size):
+               ONION         AC       DBS  ConfGuard
+ONION       0.000000 -12.093705 -1.263668 -31.161791
+AC         12.093705   0.000000  0.709554  -1.679776
+DBS         1.263668  -0.709554  0.000000  -1.017961
+ConfGuard  31.161791   1.679776  1.017961   0.000000
+
+Interpretation: |d| < 0.2 trivial, 0.2-0.5 small, 0.5-0.8 medium, >0.8 large.

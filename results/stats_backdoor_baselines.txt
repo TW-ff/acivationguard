@@ -1,0 +1,16 @@
+Statistical significance test for BACKDOOR
+P-values (paired t-test):
+                  ONION        AC           DBS     ConfGuard
+ONION      1.000000e+00  0.638958  4.709935e-09  1.001094e-05
+AC         6.389580e-01  1.000000  3.883350e-05  7.391936e-01
+DBS        4.709935e-09  0.000039  1.000000e+00  4.645192e-09
+ConfGuard  1.001094e-05  0.739194  4.645192e-09  1.000000e+00
+
+Cohen's d (effect size):
+                ONION         AC         DBS   ConfGuard
+ONION        0.000000   0.320526 -119.479609   17.559512
+AC          -0.320526   0.000000  -12.834317   -0.225181
+DBS        119.479609  12.834317    0.000000  120.225151
+ConfGuard  -17.559512   0.225181 -120.225151    0.000000
+
+Interpretation: |d| < 0.2 trivial, 0.2-0.5 small, 0.5-0.8 medium, >0.8 large.

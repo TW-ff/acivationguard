@@ -1,0 +1,19 @@
+Statistical significance test for CORDYCEPS attack
+Based on F1 scores across seeds.
+Note: ONION results are identical across seeds, so its comparisons may be invalid.
+
+P-values (paired t-test):
+                  ONION        AC       DBS     ConfGuard
+ONION      1.000000e+00  0.092697  0.115109  1.088767e-08
+AC         9.269664e-02  1.000000  0.503422  7.765369e-01
+DBS        1.151093e-01  0.503422  1.000000  3.251318e-01
+ConfGuard  1.088767e-08  0.776537  0.325132  1.000000e+00
+
+Cohen's d (effect size):
+               ONION        AC       DBS  ConfGuard
+ONION       0.000000 -1.391133 -1.269739 -96.895419
+AC          1.391133  0.000000 -0.563112   0.192715
+DBS         1.269739  0.563112  0.000000   0.711111
+ConfGuard  96.895419 -0.192715 -0.711111   0.000000
+
+Interpretation: |d| < 0.2 trivial, 0.2-0.5 small, 0.5-0.8 medium, >0.8 large.
